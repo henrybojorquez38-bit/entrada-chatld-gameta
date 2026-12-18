@@ -1,0 +1,7 @@
+{
+  "name": "Entrada ChaTLD · Mobile Store",
+  "description": "Entrada ChaTLD que conecta con Mobile Store, generador de bots, plataforma y banco de pruebas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
